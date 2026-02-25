@@ -20,7 +20,10 @@ Aplikasi manajemen biodata siswa yang modern dengan antarmuka pengguna (UI) yang
 
 | 📊 Direktori Siswa | 📝 Tambah Biodata | 👤 Profil Detail |
 | :---: | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/27c95b6c-c9f5-4700-84c1-3965d06b5391" width="250" alt="Direktori Siswa" /> | <img src="https://github.com/user-attachments/assets/0663189d-773b-48d6-9cc3-1d0e51357630" width="250" alt="Tambah Biodata" /> | <img src="https://github.com/user-attachments/assets/2f9c4710-8636-476f-9975-f09c7304e287" width="250" alt="Profil Detail" /> |
+| <img width="1919" height="1079" alt="Screenshot 2026-02-25 075957" src="https://github.com/user-attachments/assets/a3dfb7f4-c6af-439e-807d-911edcf72f54" />
+ |<img width="1919" height="1079" alt="Screenshot 2026-02-25 080008" src="https://github.com/user-attachments/assets/84d71150-7adc-4799-9936-90c307815169" />
+ | <img width="1919" height="1079" alt="Screenshot 2026-02-25 080017" src="https://github.com/user-attachments/assets/fe012827-ff06-4c08-812a-655b6e90f994" />
+ |
 | *Modern Card List* | *Validated Form* | *Profile Header UI* |
 
 ---
